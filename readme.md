@@ -16,3 +16,7 @@ Git commits can be signed. This can have several benefits like:
 - Integrity
 - Security & Auditing
 - Trust
+
+### Setting up singed commits
+
+:TODO:
